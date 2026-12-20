@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-20T13:19:29.882570+00:00",
+  "updated": "2026-12-20T18:22:05.698126+00:00",
   "source": "https://www.eredmenyek.com/csapat/mtk-budapest/ppX6bEHk/eredmenyek/",
   "matches": [
+    {
+      "text": "Kisvarda Fc - MTK Budapest",
+      "url": "https://www.eredmenyek.com/merkozes/foci/kisvarda-fc-W8WY1Eze/mtk-budapest-ppX6bEHk/?mid=n9V662h3",
+      "stats_url": "https://www.eredmenyek.com/merkozes/foci/kisvarda-fc-W8WY1Eze/mtk-budapest-ppX6bEHk/osszefoglalas/statisztika/?mid=n9V662h3"
+    },
     {
       "text": "Debreceni Vsc - MTK Budapest",
       "url": "https://www.eredmenyek.com/merkozes/foci/debreceni-vsc-8KymAhn2/mtk-budapest-ppX6bEHk/?mid=E5fAyrgT",
@@ -2196,11 +2201,6 @@
       "text": "Csakvar - MTK Budapest",
       "url": "https://www.eredmenyek.com/merkozes/foci/csakvar-6Bcf5DcH/mtk-budapest-ppX6bEHk/?mid=C4melaSJ",
       "stats_url": "https://www.eredmenyek.com/merkozes/foci/csakvar-6Bcf5DcH/mtk-budapest-ppX6bEHk/osszefoglalas/statisztika/?mid=C4melaSJ"
-    },
-    {
-      "text": "Gyirmot Fc Gyor - MTK Budapest",
-      "url": "https://www.eredmenyek.com/merkozes/foci/gyirmot-fc-gyor-02KZ7Tp1/mtk-budapest-ppX6bEHk/?mid=niFOws0q",
-      "stats_url": "https://www.eredmenyek.com/merkozes/foci/gyirmot-fc-gyor-02KZ7Tp1/mtk-budapest-ppX6bEHk/osszefoglalas/statisztika/?mid=niFOws0q"
     }
   ]
 }
